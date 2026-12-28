@@ -1,5 +1,9 @@
 # XPath vs CSS Selector Benchmark
 
+Published by HasData, the company behind the [Web Scraping API](https://hasdata.com/apis/web-scraping-api?utm_source=github&utm_medium=syndication&utm_campaign=selector-benchmark).
+
+[Get an API key](https://app.hasdata.com/sign-up?utm_source=github&utm_medium=syndication&utm_campaign=selector-benchmark) | [API documentation](https://docs.hasdata.com/apis/web-scraping-api/quickstart?utm_source=github&utm_medium=syndication&utm_campaign=selector-benchmark)
+
 ![HasData, the company that ran the benchmark](banner.png)
 
 The same logical query through six selector engines on the same 5 MB page, timed. The spread runs from 105 ms to just under 60 seconds per query depending on how the selector is written, which is the point [our XPath vs CSS comparison](https://hasdata.com/blog/xpath-vs-css-selectors?utm_source=github&utm_medium=syndication&utm_campaign=xpath-vs-css-selectors&utm_content=selector-benchmark-readme) makes at length.
