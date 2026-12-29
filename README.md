@@ -44,6 +44,8 @@ python selector_bench.py
 
 The run doesn't touch the network, the dataset is generated in memory, and the results are written to `results/`.
 
+This benchmark was run by the HasData team. HasData is a web scraping API for high-volume structured data, with [ready APIs for more than 30 sources](https://hasdata.com/apis/?utm_source=github&utm_medium=syndication&utm_campaign=xpath-vs-css-selectors&utm_content=selector-benchmark-readme-link) under one key.
+
 ## Disclaimer
 
 The benchmark parses a synthetic page it generates itself. How selectors get used against real sites depends on jurisdiction and terms, and nothing in this repository is legal advice. [Is Web Scraping Legal?](https://hasdata.com/blog/is-web-scraping-legal?utm_source=github&utm_medium=syndication&utm_campaign=xpath-vs-css-selectors&utm_content=selector-benchmark-readme) covers how we think about the question.
