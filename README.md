@@ -40,6 +40,7 @@ A synthetic e-commerce page with nested product cards and noise markup, sized to
 ```bash
 pip install lxml cssselect beautifulsoup4
 python selector_bench.py
+SIZE_MB=1 python selector_bench.py   # the 1 MB control run; PowerShell: $env:SIZE_MB=1; python selector_bench.py
 ```
 
 The run doesn't touch the network, the dataset is generated in memory, and the results are written to `results/`.
